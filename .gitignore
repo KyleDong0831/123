@@ -1,0 +1,85 @@
+# Build outputs
+build/
+build*/
+cmake-build-*/
+out/
+
+# Shell redirect artifacts (Git Bash on Windows)
+nul
+
+# Self-developing agent artifacts
+agent_workspace/
+agent_experience.jsonl
+world_save.bin
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated files
+*.generated.h
+*.generated.cpp
+
+# Logs
+*.log
+logs/
+
+# Runtime / local state
+imgui.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Dependencies (if using vendored dependencies)
+external/*/build/
+
+# Test outputs
+test_results/
+coverage/
+
+# Profiling
+*.prof
+*.trace
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Package manager
+node_modules/
+venv/
+.venv/
+
+# Editor backup
+*~
+*.orig
+web3-agent/target/
+web3-agent/contracts/out/
+web3-agent/contracts/cache/
+
+# Compiled JNI / native libraries (built from src/ via CMake)
+web3-agent/*.dll
+web3-agent/*.so
+web3-agent/*.dylib
+
+# web3-ide build artifacts
+web3-ide/**/target/
+web3-ide/web-ui/src/main/frontend/node/
+web3-ide/web-ui/src/main/frontend/dist/
+
+# coverage output
+coverage/
+
+# Local Web3 wallet material
+web3-ide/agent-service/data/keystore/
